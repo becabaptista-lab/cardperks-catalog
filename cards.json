@@ -1,0 +1,161 @@
+{
+  "version": "2026.12.28",
+  "cards": [
+    {
+      "id": "amex_platinum",
+      "name": "Amex Platinum",
+      "issuer": "American Express",
+      "annualFee": 895,
+      "benefits": [
+        { "id": "amex_plat_uber", "title": "Uber Cash", "amount": 15, "cadence": "monthly" },
+        { "id": "amex_plat_ent", "title": "Digital Entertainment Credit", "amount": 20, "cadence": "monthly" },
+        { "id": "amex_plat_walmart", "title": "Walmart+ Credit", "amount": 12.95, "cadence": "monthly" },
+        { "id": "amex_plat_saks", "title": "Saks Fifth Avenue Credit", "amount": 50, "cadence": "semiAnnual" },
+        { "id": "amex_plat_airline", "title": "Airline Fee Credit", "amount": 200, "cadence": "annual" },
+        { "id": "amex_plat_hotel", "title": "Hotel Credit (FHR/THC)", "amount": 200, "cadence": "annual" },
+        { "id": "amex_plat_clear", "title": "CLEAR Plus Credit", "amount": 219, "cadence": "annual" },
+        { "id": "amex_plat_oura", "title": "Oura Ring Credit", "amount": 200, "cadence": "annual" },
+        { "id": "amex_plat_equinox", "title": "Equinox Credit", "amount": 300, "cadence": "annual" },
+        { "id": "amex_plat_soulcycle", "title": "SoulCycle At-Home Bike Credit", "amount": 300, "cadence": "annual" },
+        { "id": "amex_plat_ge", "title": "Global Entry / TSA PreCheck", "amount": 120, "cadence": "annual" },
+        { "id": "amex_plat_lounge", "title": "Lounge Access (Centurion / Priority Pass)", "amount": 0, "cadence": "annual" },
+        { "id": "amex_plat_status", "title": "Marriott Bonvoy & Hilton Gold Status", "amount": 0, "cadence": "annual" },
+        { "id": "amex_plat_cell", "title": "Cell Phone Protection", "amount": 0, "cadence": "annual" },
+        { "id": "amex_plat_shoprunner", "title": "ShopRunner Membership", "amount": 0, "cadence": "annual" },
+        { "id": "amex_plat_guests", "title": "Complimentary Centurion Lounge Guests (2)", "amount": 0, "cadence": "annual", "threshold": 75000 }
+      ]
+    },
+    {
+      "id": "amex_gold",
+      "name": "Amex Gold",
+      "issuer": "American Express",
+      "annualFee": 325,
+      "benefits": [
+        { "id": "amex_gold_uber", "title": "Uber Cash", "amount": 10, "cadence": "monthly" },
+        { "id": "amex_gold_dining", "title": "Dining Credit (Grubhub, Cheesecake Factory, etc.)", "amount": 10, "cadence": "monthly" },
+        { "id": "amex_gold_dunkin", "title": "Dunkin' Credit", "amount": 7, "cadence": "monthly" },
+        { "id": "amex_gold_resy", "title": "Resy Credit", "amount": 50, "cadence": "semiAnnual" },
+        { "id": "amex_gold_hotel", "title": "The Hotel Collection Credit (2+ nights)", "amount": 100, "cadence": "annual" },
+        { "id": "amex_gold_car", "title": "Car Rental Loss & Damage Insurance", "amount": 0, "cadence": "annual" },
+        { "id": "amex_gold_bag", "title": "Baggage Insurance Plan", "amount": 0, "cadence": "annual" }
+      ]
+    },
+    {
+      "id": "blue_cash_preferred",
+      "name": "Blue Cash Preferred",
+      "issuer": "American Express",
+      "annualFee": 95,
+      "benefits": [
+        { "id": "bcp_disney", "title": "Disney Streaming Credit ($10/mo)", "amount": 10, "cadence": "monthly" },
+        { "id": "bcp_grocery", "title": "6% Back at U.S. Supermarkets (up to $6k/yr)", "amount": 0, "cadence": "annual" },
+        { "id": "bcp_streaming", "title": "6% Back on Select U.S. Streaming", "amount": 0, "cadence": "annual" },
+        { "id": "bcp_gas", "title": "3% Back on Gas & Transit", "amount": 0, "cadence": "annual" },
+        { "id": "bcp_purchase", "title": "Purchase & Return Protection", "amount": 0, "cadence": "annual" },
+        { "id": "bcp_warranty", "title": "Extended Warranty", "amount": 0, "cadence": "annual" }
+      ]
+    },
+    {
+      "id": "chase_sapphire_reserve",
+      "name": "Chase Sapphire Reserve",
+      "issuer": "Chase",
+      "annualFee": 795,
+      "benefits": [
+        { "id": "csr_travel", "title": "Travel Credit", "amount": 300, "cadence": "annual" },
+        { "id": "csr_the_edit", "title": "The Edit Hotel Credit", "amount": 250, "cadence": "semiAnnual" },
+        { "id": "csr_dining", "title": "Exclusive Tables Dining Credit", "amount": 150, "cadence": "semiAnnual" },
+        { "id": "csr_stubhub", "title": "StubHub & viagogo Credit", "amount": 150, "cadence": "semiAnnual" },
+        { "id": "csr_doordash", "title": "DoorDash Promotions", "amount": 35, "cadence": "monthly" },
+        { "id": "csr_dashpass", "title": "DoorDash DashPass Membership", "amount": 120, "cadence": "annual" },
+        { "id": "csr_apple", "title": "Apple TV+ & Apple Music", "amount": 324, "cadence": "annual" },
+        { "id": "csr_lyft", "title": "Lyft Ride Credit", "amount": 10, "cadence": "monthly" },
+        { "id": "csr_peloton", "title": "Peloton Membership Credit", "amount": 10, "cadence": "monthly" },
+        { "id": "csr_ge", "title": "Global Entry / TSA PreCheck / NEXUS", "amount": 120, "cadence": "annual" },
+        { "id": "csr_lounge", "title": "Priority Pass & Sapphire Lounge Access", "amount": 0, "cadence": "annual" },
+        { "id": "csr_rental", "title": "Primary Rental Car Insurance", "amount": 0, "cadence": "annual" },
+        { "id": "csr_trip", "title": "Trip Cancellation / Delay Insurance", "amount": 0, "cadence": "annual" },
+        { "id": "csr_sw_credit", "title": "Southwest Chase Travel Credit", "amount": 500, "cadence": "annual", "threshold": 75000 },
+        { "id": "csr_shops", "title": "The Shops at Chase Credit", "amount": 250, "cadence": "annual", "threshold": 75000 },
+        { "id": "csr_ihg", "title": "IHG Diamond Elite Status", "amount": 0, "cadence": "annual", "threshold": 75000 },
+        { "id": "csr_hyatt", "title": "World of Hyatt Explorist Status", "amount": 0, "cadence": "annual", "threshold": 75000 },
+        { "id": "csr_sw_alist", "title": "Southwest A-List Status", "amount": 0, "cadence": "annual", "threshold": 75000 }
+      ]
+    },
+    {
+      "id": "chase_sapphire_preferred",
+      "name": "Chase Sapphire Preferred",
+      "issuer": "Chase",
+      "annualFee": 95,
+      "benefits": [
+        { "id": "csp_doordash", "title": "DoorDash Non-Restaurant Credit", "amount": 10, "cadence": "monthly" },
+        { "id": "csp_hotel", "title": "Annual Chase Travel Hotel Credit", "amount": 50, "cadence": "annual" },
+        { "id": "csp_boost", "title": "10% Anniversary Points Boost", "amount": 0, "cadence": "annual" },
+        { "id": "csp_rental", "title": "Primary Rental Car Insurance", "amount": 0, "cadence": "annual" },
+        { "id": "csp_trip", "title": "Trip Cancellation / Interruption Insurance", "amount": 0, "cadence": "annual" },
+        { "id": "csp_warranty", "title": "Extended Warranty Protection", "amount": 0, "cadence": "annual" }
+      ]
+    },
+    {
+      "id": "united_club_infinite",
+      "name": "United Club Infinite",
+      "issuer": "Chase",
+      "annualFee": 525,
+      "benefits": [
+        { "id": "uci_club", "title": "United Club Membership", "amount": 650, "cadence": "annual" },
+        { "id": "uci_ge", "title": "Global Entry / TSA PreCheck / NEXUS", "amount": 120, "cadence": "annual" },
+        { "id": "uci_rideshare", "title": "Rideshare Credit", "amount": 100, "cadence": "annual" },
+        { "id": "uci_bags", "title": "First & Second Checked Bags Free", "amount": 0, "cadence": "annual" },
+        { "id": "uci_premier", "title": "Premier Access Travel Services", "amount": 0, "cadence": "annual" },
+        { "id": "uci_ihg", "title": "IHG Rewards Platinum Elite Status", "amount": 0, "cadence": "annual" },
+        { "id": "uci_inflight", "title": "25% Back on Inflight Purchases", "amount": 0, "cadence": "annual" },
+        { "id": "uci_all_access", "title": "United Club All Access + 4 Guest Passes", "amount": 0, "cadence": "annual", "threshold": 50000 }
+      ]
+    },
+    {
+      "id": "united_explorer",
+      "name": "United Explorer",
+      "issuer": "Chase",
+      "annualFee": 150,
+      "benefits": [
+        { "id": "ue_instacart", "title": "Instacart Credit", "amount": 10, "cadence": "monthly" },
+        { "id": "ue_rideshare", "title": "Rideshare Credit (opt-in required)", "amount": 5, "cadence": "monthly" },
+        { "id": "ue_hotels", "title": "United Hotels Credit (2 stays x $50)", "amount": 100, "cadence": "annual" },
+        { "id": "ue_jsx", "title": "JSX Flight Credit", "amount": 100, "cadence": "annual" },
+        { "id": "ue_car", "title": "Avis / Budget Rental Credit (via MileagePlus)", "amount": 50, "cadence": "annual" },
+        { "id": "ue_ge", "title": "Global Entry / TSA PreCheck / NEXUS", "amount": 120, "cadence": "annual" },
+        { "id": "ue_passes", "title": "2 United Club One-Time Passes", "amount": 0, "cadence": "annual" },
+        { "id": "ue_bags", "title": "Free First Checked Bag & Group 2 Boarding", "amount": 0, "cadence": "annual" },
+        { "id": "ue_inflight", "title": "25% Back on Inflight Purchases", "amount": 0, "cadence": "annual" },
+        { "id": "ue_travelbank", "title": "United TravelBank Credit", "amount": 100, "cadence": "annual", "threshold": 20000 }
+      ]
+    },
+    {
+      "id": "marriott_bonvoy_boundless",
+      "name": "Marriott Bonvoy Boundless",
+      "issuer": "Chase",
+      "annualFee": 95,
+      "benefits": [
+        { "id": "mbb_fna", "title": "Annual Free Night Award (up to 35k pts)", "amount": 0, "cadence": "annual" },
+        { "id": "mbb_silver", "title": "Automatic Silver Elite Status", "amount": 0, "cadence": "annual" },
+        { "id": "mbb_nights", "title": "15 Elite Night Credits", "amount": 0, "cadence": "annual" },
+        { "id": "mbb_bag", "title": "Baggage Delay & Lost Luggage Insurance", "amount": 0, "cadence": "annual" },
+        { "id": "mbb_purchase", "title": "Purchase Protection", "amount": 0, "cadence": "annual" },
+        { "id": "mbb_gold", "title": "Marriott Gold Elite Status Upgrade", "amount": 0, "cadence": "annual", "threshold": 35000 }
+      ]
+    },
+    {
+      "id": "capital_one_venture_x",
+      "name": "Capital One Venture X",
+      "issuer": "Capital One",
+      "annualFee": 395,
+      "benefits": [
+        { "id": "vx_travel", "title": "Capital One Travel Credit", "amount": 300, "cadence": "annual" },
+        { "id": "vx_miles", "title": "10,000 Anniversary Bonus Miles (~$100)", "amount": 100, "cadence": "annual" },
+        { "id": "vx_ge", "title": "Global Entry / TSA PreCheck Credit", "amount": 120, "cadence": "annual" },
+        { "id": "vx_lounge", "title": "Capital One & Priority Pass Lounge Access", "amount": 0, "cadence": "annual" },
+        { "id": "vx_hertz", "title": "Hertz President's Circle Status", "amount": 0, "cadence": "annual" },
+        { "id": "vx_rental", "title": "Primary Rental Car Insurance", "amount": 0, "cadence": "annual" },
+        { "id": "vx_cell", "title": "Cell Phone Protection", "amount": 0, "cadence": "annual" }
+      ]
+    }
+  ]
+}
