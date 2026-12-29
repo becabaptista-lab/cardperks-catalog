@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "cards": [
     {
       "id": "amex-platinum",
@@ -58,6 +58,17 @@
       ]
     },
     {
+      "id": "amex-blue-cash-everyday",
+      "name": "Blue Cash Everyday",
+      "issuer": "American Express",
+      "annualFee": 0,
+      "benefits": [
+        { "id": "bce-disney", "title": "Disney Streaming Credit", "amount": 7, "cadence": "monthly", "threshold": null },
+        { "id": "bce-rates", "title": "3% Back at U.S. Supermarkets, Online Retail & Gas (up to $6k/yr each)", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "bce-protection", "title": "Purchase Protection & Car Rental Loss/Damage", "amount": 0, "cadence": "annual", "threshold": null }
+      ]
+    },
+    {
       "id": "chase-sapphire-reserve",
       "name": "Chase Sapphire Reserve",
       "issuer": "Chase",
@@ -96,6 +107,45 @@
         { "id": "csp-rental", "title": "Primary Rental Car Insurance", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "csp-trip", "title": "Trip Cancellation / Interruption Insurance", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "csp-warranty", "title": "Extended Warranty Protection", "amount": 0, "cadence": "annual", "threshold": null }
+      ]
+    },
+    {
+      "id": "chase-prime-visa",
+      "name": "Prime Visa",
+      "issuer": "Chase",
+      "annualFee": 0,
+      "benefits": [
+        { "id": "pv-amazon", "title": "5% Back at Amazon, Whole Foods & Chase Travel (with Prime)", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "pv-everyday", "title": "2% Back at Gas, Restaurants & Local Transit", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "pv-warranty", "title": "Extended Warranty & Purchase Protection", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "pv-baggage", "title": "Baggage Delay & Lost Luggage Insurance", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "pv-rental", "title": "Auto Rental Coverage (Secondary)", "amount": 0, "cadence": "annual", "threshold": null }
+      ]
+    },
+    {
+      "id": "chase-freedom-unlimited",
+      "name": "Chase Freedom Unlimited",
+      "issuer": "Chase",
+      "annualFee": 0,
+      "benefits": [
+        { "id": "cfu-travel", "title": "5% Back on Chase Travel", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "cfu-dining", "title": "3% Back on Dining & Drugstores", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "cfu-all", "title": "1.5% Back on All Other Purchases", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "cfu-trip", "title": "Trip Cancellation & Interruption Insurance", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "cfu-warranty", "title": "Extended Warranty & Purchase Protection", "amount": 0, "cadence": "annual", "threshold": null }
+      ]
+    },
+    {
+      "id": "chase-freedom-flex",
+      "name": "Chase Freedom Flex",
+      "issuer": "Chase",
+      "annualFee": 0,
+      "benefits": [
+        { "id": "cff-rotating", "title": "5% Rotating Quarterly Categories (up to $1,500/qtr)", "amount": 0, "cadence": "quarterly", "threshold": null },
+        { "id": "cff-travel", "title": "5% Back on Chase Travel", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "cff-dining", "title": "3% Back on Dining & Drugstores", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "cff-ftf", "title": "No Foreign Transaction Fees", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "cff-trip", "title": "Trip Cancellation & Purchase Protection", "amount": 0, "cadence": "annual", "threshold": null }
       ]
     },
     {
@@ -147,6 +197,44 @@
       ]
     },
     {
+      "id": "amex-marriott-bonvoy-brilliant",
+      "name": "Marriott Bonvoy Brilliant",
+      "issuer": "American Express",
+      "annualFee": 650,
+      "benefits": [
+        { "id": "mbr-dining", "title": "Dining Credit", "amount": 25, "cadence": "monthly", "threshold": null },
+        { "id": "mbr-fna", "title": "Annual Free Night Award (up to 85k pts)", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "mbr-platinum", "title": "Marriott Bonvoy Platinum Elite Status", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "mbr-lounge", "title": "Priority Pass Select Lounge Access", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "mbr-global-entry", "title": "Global Entry / TSA PreCheck Credit", "amount": 120, "cadence": "oneTime", "threshold": null }
+      ]
+    },
+    {
+      "id": "amex-hilton-aspire",
+      "name": "Hilton Honors Aspire",
+      "issuer": "American Express",
+      "annualFee": 550,
+      "benefits": [
+        { "id": "aha-resort", "title": "Hilton Resort Credit", "amount": 200, "cadence": "semiAnnual", "threshold": null },
+        { "id": "aha-flight", "title": "Flight Credit", "amount": 50, "cadence": "quarterly", "threshold": null },
+        { "id": "aha-clear", "title": "CLEAR Plus Credit", "amount": 199, "cadence": "annual", "threshold": null },
+        { "id": "aha-fna", "title": "Annual Free Night Reward", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "aha-diamond", "title": "Hilton Diamond Status", "amount": 0, "cadence": "annual", "threshold": null }
+      ]
+    },
+    {
+      "id": "chase-world-of-hyatt",
+      "name": "World of Hyatt",
+      "issuer": "Chase",
+      "annualFee": 95,
+      "benefits": [
+        { "id": "woh-fna", "title": "Annual Free Night Award (Category 1–4)", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "woh-discoverist", "title": "Hyatt Discoverist Status", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "woh-nights", "title": "5 Qualifying Night Credits per Year", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "woh-ftf", "title": "No Foreign Transaction Fees", "amount": 0, "cadence": "annual", "threshold": null }
+      ]
+    },
+    {
       "id": "capital-one-venture-x",
       "name": "Capital One Venture X",
       "issuer": "Capital One",
@@ -159,6 +247,17 @@
         { "id": "vx-hertz", "title": "Hertz President's Circle Status", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "vx-rental", "title": "Primary Rental Car Insurance", "amount": 0, "cadence": "annual", "threshold": null },
         { "id": "vx-cell", "title": "Cell Phone Protection", "amount": 0, "cadence": "annual", "threshold": null }
+      ]
+    },
+    {
+      "id": "citi-double-cash",
+      "name": "Citi Double Cash",
+      "issuer": "Citi",
+      "annualFee": 0,
+      "benefits": [
+        { "id": "cdc-cashback", "title": "2% Back on Every Purchase (1% buy + 1% pay)", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "cdc-travel", "title": "5% Back on Citi Travel Hotels, Car Rentals & Attractions", "amount": 0, "cadence": "annual", "threshold": null },
+        { "id": "cdc-entertainment", "title": "Citi Entertainment Presale Access", "amount": 0, "cadence": "annual", "threshold": null }
       ]
     }
   ]
